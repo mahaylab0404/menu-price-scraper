@@ -1,0 +1,275 @@
+{
+  "status": "complete",
+  "items": [
+    {
+      "id": "232e868e670d946c",
+      "section": "Breakfast",
+      "parent_section": null,
+      "name": "Orange Oat Bowl",
+      "description": "Oats, orange zest & cinnamon.",
+      "section_note": null,
+      "prices": [
+        {
+          "size": "Small",
+          "amount": "6.50",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$6.50",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(1)",
+            "text": "$6.50"
+          }
+        },
+        {
+          "size": "Large",
+          "amount": "9.00",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$9.00",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(1)",
+            "text": "$9.00"
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": "$",
+      "availability": null,
+      "flags": [],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(1)",
+        "text": "Orange Oat Bowl | Oats, orange zest & cinnamon. | Small $6.50 | Large $9.00"
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    },
+    {
+      "id": "60fcccec44dcc861",
+      "section": "Breakfast",
+      "parent_section": null,
+      "name": "Sunrise Toast",
+      "description": "Tomato, basil.",
+      "section_note": null,
+      "prices": [
+        {
+          "size": null,
+          "amount": "8.25",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$8.25",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(2)",
+            "text": "$8.25"
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": "$",
+      "availability": null,
+      "flags": [
+        "DUPLICATE_MERGED"
+      ],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(2)",
+        "text": "Sunrise Toast | Tomato, basil. | $8.25",
+        "also_at": [
+          "main#menu > article:nth-of-type(3)"
+        ]
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    },
+    {
+      "id": "9abf986c8d4f6da9",
+      "section": "Breakfast",
+      "parent_section": null,
+      "name": "Garden Hash",
+      "description": "Potato and peppers.",
+      "section_note": null,
+      "prices": [
+        {
+          "size": null,
+          "amount": "11.00",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$11",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(4)",
+            "text": "$11"
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": "$",
+      "availability": "Sold out",
+      "flags": [],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(4)",
+        "text": "Garden Hash | Potato and peppers. | Sold out | $11"
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    },
+    {
+      "id": "9fce30c051d0cc0e",
+      "section": "Breakfast",
+      "parent_section": null,
+      "name": "Daily Tart",
+      "description": "Ask us about today's selection.",
+      "section_note": null,
+      "prices": [
+        {
+          "size": null,
+          "amount": null,
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": null,
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(5)",
+            "text": null
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": null,
+      "availability": null,
+      "flags": [
+        "PRICE_MISSING"
+      ],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(5)",
+        "text": "Daily Tart | Ask us about today's selection."
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    },
+    {
+      "id": "3220d640e63c7397",
+      "section": "Drinks",
+      "parent_section": null,
+      "name": "Cold Brew",
+      "description": null,
+      "section_note": null,
+      "prices": [
+        {
+          "size": "12 oz",
+          "amount": "3.75",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$3.75",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(6)",
+            "text": "$3.75"
+          }
+        },
+        {
+          "size": "16 oz",
+          "amount": "5.25",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$5.25",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(6)",
+            "text": "$5.25"
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": "$",
+      "availability": null,
+      "flags": [],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(6)",
+        "text": "Cold Brew | 12 oz $3.75 · 16 oz $5.25"
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    },
+    {
+      "id": "7cff6fd0526de9bd",
+      "section": "Drinks",
+      "parent_section": null,
+      "name": "Loose-leaf Tea",
+      "description": "Mint or black tea.",
+      "section_note": null,
+      "prices": [
+        {
+          "size": null,
+          "amount": "3.00",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "raw": "$3",
+          "qualifier": null,
+          "evidence": {
+            "source_url": "fixtures/set1/A.html",
+            "location": "main#menu > article:nth-of-type(7)",
+            "text": "$3"
+          }
+        }
+      ],
+      "currency": "USD",
+      "currency_symbol": "$",
+      "availability": null,
+      "flags": [],
+      "evidence": {
+        "source_url": "fixtures/set1/A.html",
+        "location": "main#menu > article:nth-of-type(7)",
+        "text": "Loose-leaf Tea | Mint or black tea. | $3"
+      },
+      "verified_at": "2026-12-23T06:06:38Z"
+    }
+  ],
+  "issues": [
+    {
+      "code": "PRICE_NOT_A_MENU_ITEM",
+      "severity": "info",
+      "source_url": "fixtures/set1/A.html",
+      "detail": "in page header, footer or side area: 'Gift cards $25 • © 2026 Harbor & Pine.'",
+      "raw": "Gift cards $25 • © 2026 Harbor & Pine."
+    }
+  ],
+  "sources": [
+    {
+      "source_url": "fixtures/set1/A.html",
+      "read": true,
+      "items_found": 7,
+      "items_after_merging": 6,
+      "prices": 7
+    }
+  ],
+  "fingerprint": "e269295f0b942e31c7c44ec22cf304322aec2f2a02a707e73d49770f1d75b8c0",
+  "run": {
+    "at": "2026-12-23T06:06:38Z",
+    "needs_review": 1,
+    "sources": [
+      {
+        "url": "fixtures/set1/A.html",
+        "final_url": "fixtures/set1/A.html",
+        "kind": "html",
+        "sha256": "577df01aa1c2210c3dc7eef7dfe68a9008dc0b162917668e0dea0a364d4db807"
+      }
+    ]
+  }
+}

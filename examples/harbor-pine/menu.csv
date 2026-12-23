@@ -1,0 +1,9 @@
+﻿run_status,parent_section,section,name,description,size,amount,unit,price_type,lowest,highest,price_as_written,currency,currency_symbol,availability,applies_to_section,flags,source_url,source_location,source_text,verified_at
+complete,,Breakfast,Orange Oat Bowl,"Oats, orange zest & cinnamon.",Small,6.50,,,,,$6.50,USD,$,,,,fixtures/set1/A.html,main#menu > article:nth-of-type(1),"Orange Oat Bowl | Oats, orange zest & cinnamon. | Small $6.50 | Large $9.00",2026-12-23T06:06:38Z
+complete,,Breakfast,Orange Oat Bowl,"Oats, orange zest & cinnamon.",Large,9.00,,,,,$9.00,USD,$,,,,fixtures/set1/A.html,main#menu > article:nth-of-type(1),"Orange Oat Bowl | Oats, orange zest & cinnamon. | Small $6.50 | Large $9.00",2026-12-23T06:06:38Z
+complete,,Breakfast,Sunrise Toast,"Tomato, basil.",,8.25,,,,,$8.25,USD,$,,,DUPLICATE_MERGED,fixtures/set1/A.html,main#menu > article:nth-of-type(2),"Sunrise Toast | Tomato, basil. | $8.25",2026-12-23T06:06:38Z
+complete,,Breakfast,Garden Hash,Potato and peppers.,,11.00,,,,,$11,USD,$,Sold out,,,fixtures/set1/A.html,main#menu > article:nth-of-type(4),Garden Hash | Potato and peppers. | Sold out | $11,2026-12-23T06:06:38Z
+complete,,Breakfast,Daily Tart,Ask us about today's selection.,,,,,,,,USD,,,,PRICE_MISSING,fixtures/set1/A.html,main#menu > article:nth-of-type(5),Daily Tart | Ask us about today's selection.,2026-12-23T06:06:38Z
+complete,,Drinks,Cold Brew,,12 oz,3.75,,,,,$3.75,USD,$,,,,fixtures/set1/A.html,main#menu > article:nth-of-type(6),Cold Brew | 12 oz $3.75 · 16 oz $5.25,2026-12-23T06:06:38Z
+complete,,Drinks,Cold Brew,,16 oz,5.25,,,,,$5.25,USD,$,,,,fixtures/set1/A.html,main#menu > article:nth-of-type(6),Cold Brew | 12 oz $3.75 · 16 oz $5.25,2026-12-23T06:06:38Z
+complete,,Drinks,Loose-leaf Tea,Mint or black tea.,,3.00,,,,,$3,USD,$,,,,fixtures/set1/A.html,main#menu > article:nth-of-type(7),Loose-leaf Tea | Mint or black tea. | $3,2026-12-23T06:06:38Z
